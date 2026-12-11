@@ -8917,6 +8917,11 @@
           "start": "2026-12-10",
           "end": "2026-12-17",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-18",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9336,7 +9341,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+    },
+    {
+      "title": "Skull and Bones Deluxe Edition",
+      "epic_id": "skull-and-bones--deluxe-edition",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-10",
+          "end": "2026-12-17",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
     }
   ],
-  "last_updated": "2026-12-04"
+  "last_updated": "2026-12-11"
 }
