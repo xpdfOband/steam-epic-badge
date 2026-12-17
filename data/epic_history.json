@@ -8922,6 +8922,11 @@
           "start": "2026-12-17",
           "end": "2026-12-18",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-19",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9354,7 +9359,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+    },
+    {
+      "title": "My Time at Sandrock",
+      "epic_id": "my-time-at-sandrock",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-18",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
     }
   ],
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-17"
 }
