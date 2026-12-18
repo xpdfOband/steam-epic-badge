@@ -8927,6 +8927,11 @@
           "start": "2026-12-18",
           "end": "2026-12-19",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9372,7 +9377,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
+    },
+    {
+      "title": "PlateUp!",
+      "epic_id": "plateup-a99631",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-19",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png"
     }
   ],
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-18"
 }
