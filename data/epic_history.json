@@ -8947,6 +8947,11 @@
           "start": "2026-12-22",
           "end": "2026-12-23",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-24",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9444,6 +9449,19 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png"
+    },
+    {
+      "title": "Dungeon Clawler",
+      "epic_id": "dungeon-clawler-e9f16f",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-23",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
     }
   ],
   "last_updated": "2026-12-22"
