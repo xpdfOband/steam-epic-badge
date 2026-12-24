@@ -8957,6 +8957,11 @@
           "start": "2026-12-24",
           "end": "2026-12-25",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-26",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9480,7 +9485,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
+    },
+    {
+      "title": "Sea of Stars: Sunset Edition",
+      "epic_id": "sea-of-stars-sunset-edition-c9cf97",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-25",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg"
     }
   ],
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }
