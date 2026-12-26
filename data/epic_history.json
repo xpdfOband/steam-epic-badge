@@ -8972,6 +8972,11 @@
           "start": "2026-12-26",
           "end": "2026-12-27",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-28",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9508,7 +9513,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg"
+    },
+    {
+      "title": "UNBEATABLE",
+      "epic_id": "unbeatable-e0ea49",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-27",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
     }
   ],
-  "last_updated": "2026-12-25"
+  "last_updated": "2026-12-26"
 }
