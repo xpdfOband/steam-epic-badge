@@ -8997,6 +8997,11 @@
           "start": "2026-12-29",
           "end": "2026-12-30",
           "type": "giveaway"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-31",
+          "type": "giveaway"
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-bio8j.jpg"
@@ -9546,7 +9551,20 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg"
+    },
+    {
+      "title": "The Survivalists",
+      "epic_id": "the-survivalists-a43bfc",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-30",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
     }
   ],
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-29"
 }
