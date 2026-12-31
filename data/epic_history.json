@@ -9582,6 +9582,19 @@
         }
       ],
       "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg"
+    },
+    {
+      "title": "PAYDAY 3",
+      "epic_id": "payday-3",
+      "steam_appid": null,
+      "free_dates": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-07",
+          "type": "giveaway"
+        }
+      ],
+      "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg"
     }
   ],
   "last_updated": "2026-12-31"
