@@ -8,3 +8,4 @@ data/epic_history_full.json
 dist/
 node_modules/
 docs/
+*.zip

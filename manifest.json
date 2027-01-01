@@ -1,18 +1,17 @@
 {
   "manifest_version": 3,
   "name": "Steam Epic Badge",
-  "version": "1.0.2",
-  "description": "在 Steam 商店页面标记曾在 Epic 平台赠送过的游戏",
+  "version": "1.1.0",
+  "description": "在 Steam 游戏详情页展示 Epic Games 免费赠送记录面板",
   "permissions": [
     "storage",
-    "activeTab",
     "alarms"
   ],
   "host_permissions": [
     "https://store.steampowered.com/*",
-    "https://store-content.akamaized.net/*",
-    "https://store-content.steamstatic.com/*",
-    "https://store-site-backend-static-ipv4.ak.epicgames.com/*"
+    "https://store-site-backend-static-ipv4.ak.epicgames.com/*",
+    "https://raw.githubusercontent.com/*",
+    "https://cdn.jsdelivr.net/*"
   ],
   "background": {
     "service_worker": "background.js"
@@ -31,15 +30,25 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["icons/epic-games.jpg"],
-      "matches": ["https://store.steampowered.com/*"]
+      "resources": [
+        "icons/epic-games.jpg"
+      ],
+      "matches": [
+        "https://store.steampowered.com/*"
+      ]
     }
   ],
   "content_scripts": [
     {
-      "matches": ["https://store.steampowered.com/*"],
-      "js": ["content.js"],
-      "css": ["content.css"],
+      "matches": [
+        "https://store.steampowered.com/app/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
       "run_at": "document_idle"
     }
   ]

@@ -1,11 +1,22 @@
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
-/**
- * 复制文件到构建目录
- * @param {string} src - 源路径
- * @param {string} dest - 目标路径
- */
+const rootDir = path.join(__dirname, '..');
+const distDir = path.join(rootDir, 'dist');
+
+const RUNTIME_FILES = [
+  'manifest.json',
+  'background.js',
+  'content.js',
+  'content.css',
+  'data/epic_history.json',
+  'icons/icon16.png',
+  'icons/icon48.png',
+  'icons/icon128.png',
+  'icons/epic-games.jpg',
+];
+
 function copyFile(src, dest) {
   const destDir = path.dirname(dest);
   if (!fs.existsSync(destDir)) {
@@ -14,82 +25,52 @@ function copyFile(src, dest) {
   fs.copyFileSync(src, dest);
 }
 
-/**
- * 复制目录到构建目录
- * @param {string} srcDir - 源目录
- * @param {string} destDir - 目标目录
- */
-function copyDirectory(srcDir, destDir) {
-  if (!fs.existsSync(destDir)) {
-    fs.mkdirSync(destDir, { recursive: true });
+function createZip(sourceDir, zipPath) {
+  if (fs.existsSync(zipPath)) {
+    fs.unlinkSync(zipPath);
   }
 
-  const entries = fs.readdirSync(srcDir, { withFileTypes: true });
-
-  for (const entry of entries) {
-    const srcPath = path.join(srcDir, entry.name);
-    const destPath = path.join(destDir, entry.name);
-
-    if (entry.isDirectory()) {
-      copyDirectory(srcPath, destPath);
-    } else {
-      copyFile(srcPath, destPath);
-    }
+  if (process.platform === 'win32') {
+    const psCmd = `Compress-Archive -Path '${sourceDir}\\*' -DestinationPath '${zipPath}' -Force`;
+    execFileSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', psCmd], {
+      stdio: 'inherit',
+    });
+  } else {
+    execFileSync('zip', ['-r', zipPath, '.'], {
+      cwd: sourceDir,
+      stdio: 'inherit',
+    });
   }
 }
 
-/**
- * 主构建函数
- */
 function build() {
-  const rootDir = path.join(__dirname, '..');
-  const distDir = path.join(rootDir, 'dist');
-
   console.log('Starting build...');
 
-  // 清理 dist 目录
+  const manifestPath = path.join(rootDir, 'manifest.json');
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  const version = manifest.version;
+
   if (fs.existsSync(distDir)) {
-    fs.rmSync(distDir, { recursive: true });
+    fs.rmSync(distDir, { recursive: true, force: true });
   }
   fs.mkdirSync(distDir, { recursive: true });
 
-  // 需要复制的文件和目录
-  const filesToCopy = [
-    'manifest.json',
-    'background.js',
-    'content.js',
-    'content.css',
-    'popup.html',
-    'popup.js',
-    'popup.css'
-  ];
-
-  const dirsToCopy = [
-    'utils',
-    'data',
-    'icons'
-  ];
-
-  // 复制文件
-  for (const file of filesToCopy) {
-    const srcPath = path.join(rootDir, file);
-    if (fs.existsSync(srcPath)) {
-      copyFile(srcPath, path.join(distDir, file));
-      console.log(`Copied: ${file}`);
+  for (const relPath of RUNTIME_FILES) {
+    const srcPath = path.join(rootDir, relPath);
+    if (!fs.existsSync(srcPath)) {
+      throw new Error(`Required runtime file missing: ${relPath}`);
     }
+    copyFile(srcPath, path.join(distDir, relPath));
+    console.log(`Copied: ${relPath}`);
   }
 
-  // 复制目录
-  for (const dir of dirsToCopy) {
-    const srcPath = path.join(rootDir, dir);
-    if (fs.existsSync(srcPath)) {
-      copyDirectory(srcPath, path.join(distDir, dir));
-      console.log(`Copied directory: ${dir}`);
-    }
-  }
+  const zipName = `steam-epic-badge-v${version}.zip`;
+  const zipPath = path.join(rootDir, zipName);
+  createZip(distDir, zipPath);
 
+  const stat = fs.statSync(zipPath);
+  console.log(`Created package: ${zipName} (${(stat.size / 1024).toFixed(1)} KB)`);
   console.log('Build completed successfully!');
 }
 
-// 执行构建
 build();

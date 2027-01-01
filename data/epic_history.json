@@ -1,7 +1,7 @@
 {
   "games": [
     {
-      "title": " 911 Operator",
+      "title": "911 Operator",
       "epic_id": "ecb09cc5f55345e6bf6d3d9354c12876",
       "steam_appid": 503560,
       "free_dates": [
@@ -15,7 +15,7 @@
       "status": "history"
     },
     {
-      "title": " The Forest Quartet",
+      "title": "The Forest Quartet",
       "epic_id": "bfd136c022d84738ae8a25f1cee84bac",
       "steam_appid": 1620720,
       "free_dates": [
@@ -251,7 +251,7 @@
     {
       "title": "Alba - A Wildlife Adventure",
       "epic_id": "35ab996574a049cba880170e8071c410",
-      "steam_appid": null,
+      "steam_appid": 1337010,
       "free_dates": [
         {
           "start": "2022-11-10",
@@ -274,7 +274,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Albion Online: Rogue Journeyman Bundle",
@@ -288,7 +289,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Alien: Isolation",
@@ -443,7 +445,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Ape Out",
@@ -471,7 +474,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Apex Legends™: Conduit Free Unlock Bundle",
@@ -485,7 +489,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Apex Legends™: Loba Free Unlock Bundle",
@@ -499,7 +504,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Arcade Paradise",
@@ -860,7 +866,7 @@
     {
       "title": "BioShock Infinite: Complete Edition",
       "epic_id": "bioshock-infinite-complete-edition",
-      "steam_appid": null,
+      "steam_appid": 8870,
       "free_dates": [
         {
           "start": "2022-05-26",
@@ -916,7 +922,7 @@
     {
       "title": "Blair Witch",
       "epic_id": "generalariesaudience",
-      "steam_appid": null,
+      "steam_appid": 1092660,
       "free_dates": [
         {
           "start": "2020-10-29",
@@ -1169,7 +1175,7 @@
     {
       "title": "CYGNI - All Guns Blazing",
       "epic_id": "9203d49ec588443ca7c38b32c7b12b3b",
-      "steam_appid": null,
+      "steam_appid": 1248080,
       "free_dates": [
         {
           "start": "2024-08-08",
@@ -1197,7 +1203,7 @@
     {
       "title": "Call of the Sea",
       "epic_id": "call-of-the-sea",
-      "steam_appid": null,
+      "steam_appid": 1042490,
       "free_dates": [
         {
           "start": "2023-03-09",
@@ -1840,7 +1846,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Darkest Dungeon",
@@ -1910,7 +1917,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Dead Island 2",
@@ -1929,7 +1937,7 @@
     {
       "title": "Dead by Daylight",
       "epic_id": "dead-by-daylight--forged-in-fog-chapter",
-      "steam_appid": null,
+      "steam_appid": 381210,
       "free_dates": [
         {
           "start": "2021-12-02",
@@ -1990,7 +1998,7 @@
     {
       "title": "Death's Gambit - Afterlife",
       "epic_id": "5d8070d858304252b7dada2a81815a4a",
-      "steam_appid": null,
+      "steam_appid": 356650,
       "free_dates": [
         {
           "start": "2024-08-15",
@@ -2130,12 +2138,13 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Deus Ex - Mankind Divided",
       "epic_id": "b6c256d486f241b78ba9d63602e691ff",
-      "steam_appid": null,
+      "steam_appid": 337000,
       "free_dates": [
         {
           "start": "2024-03-14",
@@ -2149,7 +2158,7 @@
     {
       "title": "Disco Elysium - The Final Cut",
       "epic_id": "0afb2607f1ac42e1b2c8f01791a505d3",
-      "steam_appid": null,
+      "steam_appid": 632470,
       "free_dates": [
         {
           "start": "2025-12-25",
@@ -2177,7 +2186,7 @@
     {
       "title": "Dishonored: Definitive Edition",
       "epic_id": "dishonored-definitive-edition",
-      "steam_appid": null,
+      "steam_appid": 205100,
       "free_dates": [
         {
           "start": "2022-12-29",
@@ -2191,7 +2200,7 @@
     {
       "title": "Divine Knockout",
       "epic_id": "divine-knockout-friends-family",
-      "steam_appid": null,
+      "steam_appid": 1294660,
       "free_dates": [
         {
           "start": "2023-01-12",
@@ -2233,7 +2242,7 @@
     {
       "title": "Doors - Paradox",
       "epic_id": "75e7a89672a046949abcf89134e8528e",
-      "steam_appid": null,
+      "steam_appid": 1622770,
       "free_dates": [
         {
           "start": "2024-02-01",
@@ -2261,7 +2270,7 @@
     {
       "title": "Dragon Age: Inquisition – Game of the Year Edition",
       "epic_id": "mystery-game-01",
-      "steam_appid": null,
+      "steam_appid": 1222690,
       "free_dates": [
         {
           "start": "2024-05-16",
@@ -2317,7 +2326,7 @@
     {
       "title": "Dying Light Enhanced Edition",
       "epic_id": "dying-light",
-      "steam_appid": null,
+      "steam_appid": 239140,
       "free_dates": [
         {
           "start": "2023-04-06",
@@ -2387,7 +2396,7 @@
     {
       "title": "Empyrion - Galactic Survival",
       "epic_id": "e29128ab3c6b4cf29e968da395dd5ee8",
-      "steam_appid": null,
+      "steam_appid": 383120,
       "free_dates": [
         {
           "start": "2024-10-10",
@@ -2565,7 +2574,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Eximius: Seize the Frontline",
@@ -2692,7 +2702,7 @@
     {
       "title": "Fallout: New Vegas - Ultimate Edition",
       "epic_id": "fallout-new-vegas--ultimate-editiongames",
-      "steam_appid": null,
+      "steam_appid": 22380,
       "free_dates": [
         {
           "start": "2023-05-25",
@@ -2715,7 +2725,12 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        38400,
+        38410,
+        38420
+      ]
     },
     {
       "title": "Farming Simulator 19",
@@ -2860,7 +2875,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Firestone Online Idle RPG",
@@ -3283,7 +3299,7 @@
     {
       "title": "Godfall: Challenger Edition",
       "epic_id": "godfall--deluxe-upgrade",
-      "steam_appid": null,
+      "steam_appid": 928960,
       "free_dates": [
         {
           "start": "2021-12-09",
@@ -3465,7 +3481,7 @@
     {
       "title": "HUMANKIND™ Standard Edition",
       "epic_id": "scorpiogeneralaudience",
-      "steam_appid": null,
+      "steam_appid": 1124300,
       "free_dates": [
         {
           "start": "2025-02-06",
@@ -3666,7 +3682,7 @@
     {
       "title": "Hood: Outlaws & Legends",
       "epic_id": "hood-outlaws-and-legends--season-3-ostara-battle-pass",
-      "steam_appid": null,
+      "steam_appid": 927350,
       "free_dates": [
         {
           "start": "2022-06-30",
@@ -3694,7 +3710,7 @@
     {
       "title": "Horizon Chase Turbo",
       "epic_id": "horizon-chase-turbo--horizon-chase-turbo-rookie-series",
-      "steam_appid": null,
+      "steam_appid": 389140,
       "free_dates": [
         {
           "start": "2021-06-24",
@@ -3746,7 +3762,7 @@
     {
       "title": "Hundred Days - Winemaking Simulator",
       "epic_id": "hundred-days-winemaking-simulator",
-      "steam_appid": null,
+      "steam_appid": 1042380,
       "free_dates": [
         {
           "start": "2022-09-08",
@@ -3860,7 +3876,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "In Sound Mind",
@@ -4207,7 +4224,7 @@
     {
       "title": "Kerbal Space Program 1",
       "epic_id": "kerbal-space-program--breaking-ground-expansion",
-      "steam_appid": null,
+      "steam_appid": 220200,
       "free_dates": [
         {
           "start": "2023-01-05",
@@ -4221,7 +4238,7 @@
     {
       "title": "Keylocker | Turn Based Cyberpunk Action",
       "epic_id": "15bd195e431843078fe1a9d9977f2f9b",
-      "steam_appid": null,
+      "steam_appid": 1325040,
       "free_dates": [
         {
           "start": "2025-07-31",
@@ -4329,7 +4346,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "LEGO Batman 2: DC Super Heroes",
@@ -4390,7 +4408,7 @@
     {
       "title": "LISA: The Definitive Edition",
       "epic_id": "lisa-the-definitive-edition",
-      "steam_appid": null,
+      "steam_appid": 335670,
       "free_dates": [
         {
           "start": "2024-04-25",
@@ -4399,7 +4417,11 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        335670,
+        379310
+      ]
     },
     {
       "title": "LONESTAR",
@@ -4474,7 +4496,7 @@
     {
       "title": "Layers of Fear: Masterpiece Edition",
       "epic_id": "cilantrogeneralaudience",
-      "steam_appid": null,
+      "steam_appid": 391720,
       "free_dates": [
         {
           "start": "2019-10-24",
@@ -5023,7 +5045,7 @@
     {
       "title": "NBA 2K21",
       "epic_id": "nba-2k21",
-      "steam_appid": null,
+      "steam_appid": 1225330,
       "free_dates": [
         {
           "start": "2021-05-20",
@@ -5374,7 +5396,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Paradigm",
@@ -5477,7 +5500,7 @@
     {
       "title": "Pillars of Eternity: Definitive Edition",
       "epic_id": "pillars-of-eternity",
-      "steam_appid": null,
+      "steam_appid": 291650,
       "free_dates": [
         {
           "start": "2020-12-10",
@@ -5613,7 +5636,7 @@
     {
       "title": "Q.U.B.E. ULTIMATE BUNDLE",
       "epic_id": "qube-ultimate-bundle",
-      "steam_appid": null,
+      "steam_appid": 1564220,
       "free_dates": [
         {
           "start": "2023-10-12",
@@ -5622,7 +5645,12 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        1564220,
+        239430,
+        359100
+      ]
     },
     {
       "title": "RAWMEN: Food Fighter Arena 🍜",
@@ -5720,7 +5748,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Rebel Galaxy",
@@ -5875,7 +5904,7 @@
     {
       "title": "Rise of the Tomb Raider: 20 Year Celebration",
       "epic_id": "rise-of-the-tomb-raider",
-      "steam_appid": null,
+      "steam_appid": 391220,
       "free_dates": [
         {
           "start": "2021-12-30",
@@ -5978,7 +6007,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Rogue Legacy",
@@ -6067,7 +6097,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Runbow",
@@ -6086,7 +6117,7 @@
     {
       "title": "Rustler - Grand Theft Horse",
       "epic_id": "3d10f32b87b94b769524cd44a12e634a",
-      "steam_appid": null,
+      "steam_appid": 844260,
       "free_dates": [
         {
           "start": "2026-01-22",
@@ -6114,7 +6145,7 @@
     {
       "title": "STALCRAFT: X Starter Edition",
       "epic_id": "d6111db209c34b068736ca33411c9209",
-      "steam_appid": null,
+      "steam_appid": 1818450,
       "free_dates": [
         {
           "start": "2026-02-19",
@@ -6287,7 +6318,7 @@
     {
       "title": "Second Extinction™",
       "epic_id": "second-extinction",
-      "steam_appid": null,
+      "steam_appid": 1024380,
       "free_dates": [
         {
           "start": "2021-12-21",
@@ -6372,7 +6403,7 @@
     {
       "title": "Shadowrun Collection",
       "epic_id": "shadowrun-collection",
-      "steam_appid": null,
+      "steam_appid": 234650,
       "free_dates": [
         {
           "start": "2020-08-27",
@@ -6381,7 +6412,12 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        234650,
+        300550,
+        346940
+      ]
     },
     {
       "title": "Sheltered",
@@ -6437,12 +6473,13 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "Sid Meier’s Civilization® VI Platinum Edition",
       "epic_id": "sid-meiers-civilization-vi--platinum-edition",
-      "steam_appid": null,
+      "steam_appid": 289070,
       "free_dates": [
         {
           "start": "2020-05-21",
@@ -6522,7 +6559,7 @@
     {
       "title": "Snakebird Complete",
       "epic_id": "mysterygame-11",
-      "steam_appid": null,
+      "steam_appid": 357300,
       "free_dates": [
         {
           "start": "2023-12-29",
@@ -6536,7 +6573,11 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        357300,
+        1014140
+      ]
     },
     {
       "title": "Sniper Ghost Warrior Contracts",
@@ -6705,7 +6746,7 @@
     {
       "title": "Star Wars Battlefront II: Celebration Edition",
       "epic_id": "star-wars-battlefront2",
-      "steam_appid": null,
+      "steam_appid": 1237950,
       "free_dates": [
         {
           "start": "2021-01-14",
@@ -6845,7 +6886,7 @@
     {
       "title": "Styx: Shards of Darkness - Deluxe Edition",
       "epic_id": "9b99ffa5a53e4317824f4ccb2b6e68d2",
-      "steam_appid": null,
+      "steam_appid": 355790,
       "free_dates": [
         {
           "start": "2026-01-15",
@@ -6901,7 +6942,7 @@
     {
       "title": "Sunderfolk - Standard Edition",
       "epic_id": "190cb955f17f48dcb8576aa8288c887f",
-      "steam_appid": null,
+      "steam_appid": 2414270,
       "free_dates": [
         {
           "start": "2026-05-14",
@@ -7411,7 +7452,7 @@
     {
       "title": "The Falconeer: Standard Edition",
       "epic_id": "the-falconeer",
-      "steam_appid": null,
+      "steam_appid": 1135260,
       "free_dates": [
         {
           "start": "2024-07-04",
@@ -7621,7 +7662,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "The Spectrum Retreat",
@@ -7696,7 +7738,7 @@
     {
       "title": "The Telltale Batman Shadows Edition",
       "epic_id": "73a4416d5cdb42f682d504fdf48e987b",
-      "steam_appid": null,
+      "steam_appid": 498240,
       "free_dates": [
         {
           "start": "2026-05-14",
@@ -7705,7 +7747,11 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        498240,
+        675260
+      ]
     },
     {
       "title": "The Textorcist: The Story of Ray Bibbia",
@@ -7916,7 +7962,7 @@
     {
       "title": "Tomb Raider: Game of the Year Edition",
       "epic_id": "tomb-raider",
-      "steam_appid": null,
+      "steam_appid": 203160,
       "free_dates": [
         {
           "start": "2021-12-30",
@@ -7963,7 +8009,7 @@
     {
       "title": "Tormentor X Punisher",
       "epic_id": "gobygeneralaudience",
-      "steam_appid": null,
+      "steam_appid": 500670,
       "free_dates": [
         {
           "start": "2020-03-26",
@@ -8033,7 +8079,7 @@
     {
       "title": "Totally Reliable Delivery Service Standard Edition",
       "epic_id": "hoatzingeneralaudience",
-      "steam_appid": null,
+      "steam_appid": 1011670,
       "free_dates": [
         {
           "start": "2025-08-14",
@@ -8145,7 +8191,7 @@
     {
       "title": "Trine Classic Collection",
       "epic_id": "ba12b3d0fde94f1cafec8e8d5dd3fe67",
-      "steam_appid": null,
+      "steam_appid": 35700,
       "free_dates": [
         {
           "start": "2025-12-30",
@@ -8154,7 +8200,13 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "steam_appids": [
+        35700,
+        35720,
+        319910,
+        690640
+      ]
     },
     {
       "title": "Tropico 5",
@@ -8243,7 +8295,7 @@
     {
       "title": "Tyranny - Gold Edition",
       "epic_id": "tyranny",
-      "steam_appid": null,
+      "steam_appid": 362960,
       "free_dates": [
         {
           "start": "2020-12-10",
@@ -8383,7 +8435,7 @@
     {
       "title": "Warhammer 40,000: Gladius - Relics of War",
       "epic_id": "warhammer-40000-gladius-relics-of-war",
-      "steam_appid": null,
+      "steam_appid": 489630,
       "free_dates": [
         {
           "start": "2023-03-16",
@@ -8710,7 +8762,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "World of Warships — Anniversary Party Favor",
@@ -8724,7 +8777,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "World of Warships — Epic Anniversary Tachibana Pack",
@@ -8738,7 +8792,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "World of Warships — Starter Pack: Albany",
@@ -8752,7 +8807,8 @@
         }
       ],
       "image": null,
-      "status": "history"
+      "status": "history",
+      "item_type": "addon"
     },
     {
       "title": "XCOM 2",
@@ -8858,9 +8914,9 @@
       "status": "history"
     },
     {
-      "title": "https://www.epicgames.com/store/p/poker-club-6e18ee",
+      "title": "Poker Club",
       "epic_id": "227fefdce66b4a6c84ccc877bb42659b",
-      "steam_appid": null,
+      "steam_appid": 1174460,
       "free_dates": [
         {
           "start": "2023-04-27",
@@ -8921,7 +8977,7 @@
     {
       "title": "Voidwrought",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2014550,
       "free_dates": [
         {
           "start": "2026-06-25",
@@ -9014,7 +9070,7 @@
     {
       "title": "I Have No Mouth, and I Must Scream",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 245390,
       "free_dates": [
         {
           "start": "2026-07-02",
@@ -9027,7 +9083,7 @@
     {
       "title": "Nova Lands",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1501610,
       "free_dates": [
         {
           "start": "2026-07-09",
@@ -9040,7 +9096,7 @@
     {
       "title": "Tattoo Tycoon",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2375260,
       "free_dates": [
         {
           "start": "2026-07-09",
@@ -9053,7 +9109,7 @@
     {
       "title": "Echo Generation: Midnight Edition",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1072300,
       "free_dates": [
         {
           "start": "2026-07-16",
@@ -9066,7 +9122,7 @@
     {
       "title": "Luto",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1729740,
       "free_dates": [
         {
           "start": "2026-07-16",
@@ -9079,7 +9135,7 @@
     {
       "title": "Foretales",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1170080,
       "free_dates": [
         {
           "start": "2026-07-23",
@@ -9092,7 +9148,7 @@
     {
       "title": "OTXO",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1608640,
       "free_dates": [
         {
           "start": "2026-07-30",
@@ -9105,7 +9161,7 @@
     {
       "title": "Sol Cesto",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2738490,
       "free_dates": [
         {
           "start": "2026-07-30",
@@ -9118,7 +9174,7 @@
     {
       "title": "Caravan SandWitch",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1582650,
       "free_dates": [
         {
           "start": "2026-08-13",
@@ -9131,7 +9187,7 @@
     {
       "title": "Cardpocalypse Standard Edition",
       "epic_id": "cardpocalypse/home",
-      "steam_appid": null,
+      "steam_appid": 904400,
       "free_dates": [
         {
           "start": "2026-08-20",
@@ -9152,12 +9208,13 @@
           "type": "giveaway"
         }
       ],
-      "image": "https://cdn1.epicgames.com/spt-assets/92837229023341268267ff64cae425a5/albion-online-7k7df.png"
+      "image": "https://cdn1.epicgames.com/spt-assets/92837229023341268267ff64cae425a5/albion-online-7k7df.png",
+      "item_type": "addon"
     },
     {
       "title": "Rival Stars Horse Racing : Desktop Edition",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1166860,
       "free_dates": [
         {
           "start": "2026-08-27",
@@ -9170,7 +9227,7 @@
     {
       "title": "Alone With You",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 564940,
       "free_dates": [
         {
           "start": "2026-09-03",
@@ -9183,7 +9240,7 @@
     {
       "title": "Luftrausers",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 233150,
       "free_dates": [
         {
           "start": "2026-09-10",
@@ -9196,7 +9253,7 @@
     {
       "title": "Astral Ascent",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1280930,
       "free_dates": [
         {
           "start": "2026-09-10",
@@ -9209,7 +9266,7 @@
     {
       "title": "Mindcop",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1517180,
       "free_dates": [
         {
           "start": "2026-09-17",
@@ -9222,7 +9279,7 @@
     {
       "title": "Shogun Showdown",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2084000,
       "free_dates": [
         {
           "start": "2026-09-17",
@@ -9235,7 +9292,7 @@
     {
       "title": "Mechabellum",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 669330,
       "free_dates": [
         {
           "start": "2026-09-24",
@@ -9248,7 +9305,7 @@
     {
       "title": "System Shock 2: 25th Anniversary Remaster",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 866570,
       "free_dates": [
         {
           "start": "2026-10-01",
@@ -9261,7 +9318,7 @@
     {
       "title": "BURIED STARS",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1025960,
       "free_dates": [
         {
           "start": "2026-10-01",
@@ -9274,7 +9331,7 @@
     {
       "title": "Out of Sight",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2526310,
       "free_dates": [
         {
           "start": "2026-10-08",
@@ -9287,7 +9344,7 @@
     {
       "title": "TerraScape",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2290000,
       "free_dates": [
         {
           "start": "2026-10-08",
@@ -9300,7 +9357,7 @@
     {
       "title": "Bad Cheese",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 3094480,
       "free_dates": [
         {
           "start": "2026-10-15",
@@ -9313,7 +9370,7 @@
     {
       "title": "Agent A: A puzzle in disguise",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 801480,
       "free_dates": [
         {
           "start": "2026-10-15",
@@ -9326,7 +9383,7 @@
     {
       "title": "Sker Ritual",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1492070,
       "free_dates": [
         {
           "start": "2026-10-22",
@@ -9339,7 +9396,7 @@
     {
       "title": "Home - A Unique Horror Adventure",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 215670,
       "free_dates": [
         {
           "start": "2026-10-22",
@@ -9352,7 +9409,7 @@
     {
       "title": "Flotsam",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 821250,
       "free_dates": [
         {
           "start": "2026-11-05",
@@ -9365,7 +9422,7 @@
     {
       "title": "Knightica",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 3093400,
       "free_dates": [
         {
           "start": "2026-11-12",
@@ -9378,7 +9435,7 @@
     {
       "title": "Mark of the Deep",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1933370,
       "free_dates": [
         {
           "start": "2026-11-19",
@@ -9404,7 +9461,7 @@
     {
       "title": "Bread and Fred",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 1607680,
       "free_dates": [
         {
           "start": "2026-11-26",
@@ -9417,7 +9474,7 @@
     {
       "title": "Strange Antiquities",
       "epic_id": "",
-      "steam_appid": null,
+      "steam_appid": 2885870,
       "free_dates": [
         {
           "start": "2026-12-03",
@@ -9430,7 +9487,7 @@
     {
       "title": "Skull and Bones Deluxe Edition",
       "epic_id": "skull-and-bones--deluxe-edition",
-      "steam_appid": null,
+      "steam_appid": 2853730,
       "free_dates": [
         {
           "start": "2026-12-10",
@@ -9443,7 +9500,7 @@
     {
       "title": "My Time at Sandrock",
       "epic_id": "my-time-at-sandrock",
-      "steam_appid": null,
+      "steam_appid": 1084600,
       "free_dates": [
         {
           "start": "2026-12-17",
@@ -9456,7 +9513,7 @@
     {
       "title": "PlateUp!",
       "epic_id": "plateup-a99631",
-      "steam_appid": null,
+      "steam_appid": 1599600,
       "free_dates": [
         {
           "start": "2026-12-18",
@@ -9469,7 +9526,7 @@
     {
       "title": "1000xRESIST",
       "epic_id": "1000xresist-fd0537",
-      "steam_appid": null,
+      "steam_appid": 1675830,
       "free_dates": [
         {
           "start": "2026-12-19",
@@ -9482,7 +9539,7 @@
     {
       "title": "Graveyard Keeper",
       "epic_id": "graveyard-keeper-fa5116",
-      "steam_appid": null,
+      "steam_appid": 599140,
       "free_dates": [
         {
           "start": "2026-12-20",
@@ -9495,7 +9552,7 @@
     {
       "title": "Demonic Mahjong",
       "epic_id": "demonic-mahjong-b2778d",
-      "steam_appid": null,
+      "steam_appid": 3444020,
       "free_dates": [
         {
           "start": "2026-12-21",
@@ -9508,7 +9565,7 @@
     {
       "title": "Dungeon Clawler",
       "epic_id": "dungeon-clawler-e9f16f",
-      "steam_appid": null,
+      "steam_appid": 2356780,
       "free_dates": [
         {
           "start": "2026-12-22",
@@ -9521,7 +9578,7 @@
     {
       "title": "Fortune Seller",
       "epic_id": "fortune-seller-218103",
-      "steam_appid": null,
+      "steam_appid": 3874000,
       "free_dates": [
         {
           "start": "2026-12-23",
@@ -9534,7 +9591,7 @@
     {
       "title": "Sea of Stars: Sunset Edition",
       "epic_id": "sea-of-stars-sunset-edition-c9cf97",
-      "steam_appid": null,
+      "steam_appid": 1244090,
       "free_dates": [
         {
           "start": "2026-12-24",
@@ -9547,7 +9604,7 @@
     {
       "title": "UNBEATABLE",
       "epic_id": "unbeatable-e0ea49",
-      "steam_appid": null,
+      "steam_appid": 2240620,
       "free_dates": [
         {
           "start": "2026-12-26",
@@ -9560,7 +9617,7 @@
     {
       "title": "The Survivalists",
       "epic_id": "the-survivalists-a43bfc",
-      "steam_appid": null,
+      "steam_appid": 897450,
       "free_dates": [
         {
           "start": "2026-12-29",
@@ -9573,7 +9630,7 @@
     {
       "title": "Another Crab's Treasure",
       "epic_id": "another-crabs-treasure-643c46",
-      "steam_appid": null,
+      "steam_appid": 1887840,
       "free_dates": [
         {
           "start": "2026-12-30",
@@ -9586,7 +9643,7 @@
     {
       "title": "PAYDAY 3",
       "epic_id": "payday-3",
-      "steam_appid": null,
+      "steam_appid": 1272080,
       "free_dates": [
         {
           "start": "2026-12-31",
@@ -9597,5 +9654,5 @@
       "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg"
     }
   ],
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }

@@ -1,117 +1,67 @@
 # Steam Epic Badge
 
-Chrome 浏览器扩展，在 Steam 商店页面标记曾在 Epic Games 平台赠送过的游戏。
+Chrome / Edge 浏览器扩展（Manifest V3），在 **Steam 游戏详情页**购买区上方展示该游戏在 Epic Games 平台的免费赠送记录面板。
 
 ## 功能特性
 
-- 🎮 自动检测 Steam 商店页面上的游戏
-- 🏷️ 在游戏图标右上角显示蓝色 "E" 角标
-- 💬 悬停显示赠送日期信息
-- 📊 支持当前免费游戏实时获取
-- 🔄 每小时自动更新 Epic 免费游戏数据
+- 仅注入 Steam 游戏详情页（`https://store.steampowered.com/app/*`），零商店列表页性能开销
+- 购买区上方原生风格面板，展示历次 Epic 赠送日期、赠送次数、版本备注与当前/即将免费状态
+- 支持同一 Steam AppID 多条记录聚合及合集映射（`steam_appids`）
+- 三层数据融合：
+  - 内置 `data/epic_history.json`（离线可用）
+  - 每 12 小时静默同步仓库最新 `epic_history.json`（GitHub Raw 主 / jsDelivr 备）
+  - 每 60 分钟请求 Epic 官方限免 API，精确判断免费窗口
+- 纯 DOM API 渲染（无 `innerHTML` 拼接），直达 Epic 商店页或搜索页
+- 通过 GitHub Releases 自动构建并分发 `.zip` 离线扩展包
 
-## 安装方法
+## 安装方法（GitHub Releases 离线包）
 
-### 开发者模式安装
+1. 前往 [Releases](https://github.com/xpdfOband/steam-epic-badge/releases/latest) 下载最新的 `steam-epic-badge-vX.Y.Z.zip`
+2. 解压到本地固定文件夹（不要解压后删除）
+3. 打开 Chrome / Edge，访问 `chrome://extensions/`（或 `edge://extensions/`）
+4. 开启右上角 **开发者模式**
+5. 点击 **加载已解压的扩展程序**，选择解压后的文件夹
 
-1. 下载或克隆本项目到本地
-2. 打开 Chrome 浏览器，访问 `chrome://extensions/`
-3. 开启右上角的"开发者模式"
-4. 点击"加载已解压的扩展程序"
-5. 选择 `steam-epic-badge` 文件夹
-6. 扩展安装完成！
+## 开发与校验
 
-### 图标说明
-
-扩展需要 PNG 格式的图标文件（16x16、48x48、128x128 像素）。
-
-当前提供的 `icon.svg` 是矢量图，需要转换为 PNG：
-
-**方法一：在线转换**
-- 访问 https://convertio.co/svg-png/
-- 上传 icon.svg，设置尺寸为 16/48/128，分别导出三个文件
-
-**方法二：使用 Python**
-```python
-# 需要安装 cairosvg: pip install cairosvg
-import cairosvg
-for size in [16, 48, 128]:
-    cairosvg.svg2png(url='icon.svg', write_to=f'icon{size}.png', output_width=size, output_height=size)
-```
-
-**方法三：使用 Inkscape**
 ```bash
-inkscape icon.svg -w 16 -h 16 -o icon16.png
-inkscape icon.svg -w 48 -h 48 -o icon48.png
-inkscape icon.svg -w 128 -h 128 -o icon128.png
+npm ci           # 安装测试依赖
+npm run lint     # BOM、JS 语法、manifest 与 epic_history.json 校验
+npm test         # 运行 Jest 单元测试
+npm run build    # 生成精简 dist/ 与 steam-epic-badge-v<version>.zip
 ```
 
-## 文件结构
+手动运行自动追新脚本（纯 Python 标准库，零依赖）：
 
+```bash
+python scripts/auto_update_epic_history.py
 ```
+
+## 目录结构
+
+```text
 steam-epic-badge/
-├── manifest.json          # 扩展配置
-├── background.js          # Service Worker（数据管理）
-├── content.js             # 内容脚本（页面操作）
-├── content.css            # 角标样式
-├── popup.html             # 弹出窗口
-├── popup.js               # 弹出窗口逻辑
-├── popup.css              # 弹出窗口样式
+├── manifest.json                         # Manifest V3 配置（仅匹配 /app/*）
+├── background.js                         # Service Worker（索引、聚合、三层同步）
+├── content.js                            # 详情页面板注入脚本（纯 DOM API）
+├── content.css                           # 详情页面板样式
 ├── data/
-│   └── epic_history.json  # Epic 赠送历史数据库
-├── icons/
-│   ├── icon.svg           # 矢量图标
-│   ├── icon16.png         # 16x16 图标（需生成）
-│   ├── icon48.png         # 48x48 图标（需生成）
-│   └── icon128.png        # 128x128 图标（需生成）
-└── utils/
-    ├── matcher.js         # 游戏名称匹配算法
-    └── storage.js         # 本地存储管理
+│   ├── epic_history.json                 # 唯一运行时数据源
+│   └── steam_epic_games.db               # 历史辅助映射库（不打入发行包）
+├── icons/                                # 扩展与面板图标
+├── scripts/
+│   ├── auto_update_epic_history.py       # GitHub Actions 定时追新与 Steam AppID 校验
+│   ├── build.js                          # 精简构建与 .zip 打包
+│   ├── lint.js                           # 语法、BOM 与数据校验
+│   └── version.js                        # 版本号递增工具
+└── tests/                                # Jest 单元测试
 ```
 
-## 使用说明
+## 自动发版流程
 
-1. 安装扩展后，访问任意 Steam 商店页面
-2. 扩展会自动扫描页面上的游戏
-3. 如果某个游戏曾在 Epic 赠送过，会在图标右上角显示蓝色 "E" 角标
-4. 鼠标悬停在角标上可查看赠送日期
-5. 点击扩展图标可查看当前免费游戏和设置
-
-## 数据来源
-
-- **当前免费游戏**: Epic Games 官方 API
-- **历史赠送数据**: 内置 JSON 数据库（可手动更新）
-
-### 更新历史数据
-
-编辑 `data/epic_history.json` 文件，按照以下格式添加游戏：
-
-```json
-{
-  "games": [
-    {
-      "title": "游戏名称",
-      "epic_id": "epic-platform-id",
-      "steam_appid": 123456,
-      "free_dates": [
-        {
-          "start": "2024-01-01",
-          "end": "2024-01-08",
-          "type": "giveaway"
-        }
-      ]
-    }
-  ],
-  "last_updated": "2025-01-01"
-}
-```
-
-## 技术栈
-
-- Chrome Extension Manifest V3
-- Vanilla JavaScript（无框架依赖）
-- Chrome Storage API
-- MutationObserver（动态页面监听）
+1. 更新 `manifest.json`、`package.json` 版本号与 `CHANGELOG.md`
+2. 提交并推送标签：`git tag v1.1.0 && git push origin master --tags`
+3. `.github/workflows/release.yml` 自动执行 lint → test → build 并上传 `.zip` 至 GitHub Release
 
 ## 许可证
 

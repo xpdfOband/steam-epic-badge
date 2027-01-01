@@ -1,20 +1,18 @@
 {
   "name": "steam-epic-badge",
-  "version": "1.0.0",
-  "description": "在 Steam 商店页面标记 Epic 免费游戏",
+  "version": "1.1.0",
+  "description": "在 Steam 游戏详情页展示 Epic Games 免费赠送记录面板",
   "main": "background.js",
   "scripts": {
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+    "lint": "node scripts/lint.js",
     "build": "node scripts/build.js",
     "version:get": "node scripts/version.js get",
     "version:patch": "node scripts/version.js bump patch",
     "version:minor": "node scripts/version.js bump minor",
-    "version:major": "node scripts/version.js bump major",
-    "release": "npm run build && git add . && git commit -m 'release: v'$(node -p \"require('./manifest.json').version\") && git tag v$(node -p \"require('./manifest.json').version\") && git push && git push --tags"
+    "version:major": "node scripts/version.js bump major"
   },
   "keywords": [
     "steam",
